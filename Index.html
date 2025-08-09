@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Ayesha Siddiqua 🎉</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, pink, purple, white, lightblue);
+        background-size: 400% 400%;
+        animation: gradientBG 10s ease infinite;
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }
+    @keyframes gradientBG {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+    h1 {
+        font-size: 2.5em;
+        margin-top: 20px;
+        animation: fadeIn 2s ease-in-out;
+    }
+    p {
+        font-size: 1.2em;
+        padding: 0 20px;
+        animation: fadeIn 4s ease-in-out;
+    }
+    @keyframes fadeIn {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+    .photo-upload {
+        margin-top: 20px;
+    }
+    input[type="file"] {
+        padding: 10px;
+        background: white;
+        color: black;
+        border-radius: 10px;
+    }
+    audio {
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<h1>🎂 Happy Birthday, Ayesha Siddiqua! 🎂</h1>
+<p>Happy Birthday🎉🎉 to you may Allah bless you✨ and ease all your pain 💔 and all the difficulties that you have been gone through and may all your wishes💫 come true, bringing happiness🌟, peace 🕊️ in your life 🌍.  
+May the pain that nobody sees or understands be removed from your life by Allah's will, in sha Allah ✨✨.  
+Once again, Happy Birthday 🎈🎈🎂..  
+Party dena mat bhulna jk 😁</p>
+
+<div class="photo-upload">
+    <p>📸 Upload your birthday photo:</p>
+    <input type="file" accept="image/*" onchange="previewPhoto(event)">
+    <br><br>
+    <img id="preview" src="" style="max-width:300px; border-radius:10px; display:none;">
+</div>
+
+<audio controls autoplay loop>
+    <source src="https://docs.google.com/uc?export=download&id=1ojE5Z8XNHON4U2P93gQ7D7oK-xEpxaVb" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+<script>
+    function previewPhoto(event) {
+        const preview = document.getElementById('preview');
+        preview.src = URL.createObjectURL(event.target.files[0]);
+        preview.style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
